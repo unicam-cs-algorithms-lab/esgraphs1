@@ -23,12 +23,12 @@ import java.util.Set;
  * possibile chiamare il metodo contains per testare la presenza o meno di un
  * nodo. Ad ogni chiave della mappa, cioè ad ogni nodo del grafo, non è
  * associata una lista concatenata dei nodi collegati, ma un set di oggetti
- * della classe GraphEdge<L> che rappresentano gli archi connessi al nodo: in
+ * della classe {@code GraphEdge<L>} che rappresentano gli archi connessi al nodo: in
  * questo modo la rappresentazione riesce a contenere anche l'eventuale peso
- * dell'arco (memorizzato nell'oggetto della classe GraphEdge<L>). Per
+ * dell'arco (memorizzato nell'oggetto della classe {@code GraphEdge<L>}). Per
  * controllare se un arco è presente basta richiamare il metodo contains in
  * questo set. I test di presenza si basano sui metodi equals ridefiniti per
- * nodi e archi nelle classi GraphNode<L> e GraphEdge<L>.
+ * nodi e archi nelle classi {@code GraphNode<L>} e {@code GraphEdge<L>}.
  *
  * Questa implementazione lascia non supportate le operazioni di rimozione di nodi e archi e le
  * operazioni indicizzate di ricerca di nodi e archi.
